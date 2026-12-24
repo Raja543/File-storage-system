@@ -56,9 +56,9 @@ const Benefits = () => {
                     item.reverse ? "md:order-2" : "md:order-1"
                   }`}
                 >
-                  <div className="rounded-xl lg:rounded-2xl overflow-hidden border border-white/10 bg-black/50 p-1.5 lg:p-2 max-w-[260px] sm:max-w-xs lg:max-w-md mx-auto">
+                  <div className="rounded-xl lg:rounded-2xl overflow-hidden border border-white/10 bg-black/50 lg:p-2 max-w-full sm:max-w-xs lg:max-w-md mx-auto">
                     <img
-                      className="w-full h-auto rounded-lg lg:rounded-xl object-cover"
+                      className="w-full h-44 sm:h-auto rounded-lg lg:rounded-xl object-cover"
                       src={`${process.env.PUBLIC_URL}${item.image}`}
                       alt={item.alt}
                     />

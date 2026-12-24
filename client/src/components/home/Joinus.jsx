@@ -36,11 +36,11 @@ const Joinus = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="hidden sm:block lg:col-span-6">
             <div className="rounded-xl lg:rounded-2xl border border-white/10 bg-black/40 p-2 lg:p-3 max-w-md mx-auto lg:max-w-none">
               <img
-                className="w-full max-h-48 sm:max-h-64 lg:max-h-none rounded-lg lg:rounded-xl object-cover"
-                src={`${process.env.PUBLIC_URL}/images/map.png`}
+                className="w-full max-h-56 lg:max-h-none rounded-lg lg:rounded-xl object-cover"
+                src={`${process.env.PUBLIC_URL}/Specialimages/map.gif`}
                 alt="Global decentralized storage network"
               />
             </div>

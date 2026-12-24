@@ -56,8 +56,8 @@ const Hero = () => {
           </Link>
         </div>
 
-        {/* Compact 3-item strip on mobile/tablet, full cards on desktop */}
-        <div className="grid grid-cols-3 sm:grid-cols-3 gap-2 sm:gap-3 lg:gap-4 mt-8 lg:mt-14 w-full max-w-3xl">
+        {/* Compact pill strip on mobile, 3-column cards on tablet & desktop */}
+        <div className="flex flex-wrap justify-center gap-2 sm:grid sm:grid-cols-3 sm:gap-3 lg:gap-4 mt-7 lg:mt-14 w-full max-w-3xl">
           {[
             { icon: Globe, label: "IPFS Pinned", sub: "Powered by Pinata" },
             { icon: Lock, label: "Wallet-Owned", sub: "On-chain hashes" },
@@ -65,10 +65,10 @@ const Hero = () => {
           ].map(({ icon: Icon, label, sub }) => (
             <div
               key={label}
-              className="flex flex-col lg:flex-row items-center lg:items-center gap-1.5 lg:gap-3 p-3 lg:px-4 lg:py-3.5 rounded-xl lg:rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-md text-center lg:text-left"
+              className="flex items-center gap-2 lg:gap-3 px-3 py-2 sm:p-3 lg:px-4 lg:py-3.5 rounded-full sm:rounded-xl lg:rounded-2xl bg-white/[0.05] border border-white/10 backdrop-blur-md text-left"
             >
-              <div className="p-2 lg:p-2.5 rounded-lg lg:rounded-xl bg-[#00ffa8]/10 text-[#00ffa8]">
-                <Icon className="w-4 h-4 lg:w-5 lg:h-5" />
+              <div className="sm:p-2 lg:p-2.5 sm:rounded-lg lg:rounded-xl sm:bg-[#00ffa8]/10 text-[#00ffa8]">
+                <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5" />
               </div>
               <div>
                 <p className="text-xs sm:text-sm font-semibold text-white">

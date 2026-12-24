@@ -4,7 +4,7 @@ import { ArrowUpRight, Mail } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="relative bg-[#070a09] text-zinc-300 border-t border-white/10">
+    <footer className="relative bg-[#070a09] text-zinc-300 border-t border-white/10 pb-16 lg:pb-0">
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#00ffa8]/50 to-transparent" />
 
       <div
