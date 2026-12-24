@@ -14,44 +14,44 @@ const Footer = () => {
         }}
       >
         <div className="bg-[#070a09]/90 backdrop-blur-md">
-          <div className="max-w-6xl mx-auto px-6 py-16">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 lg:py-16">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
               <div className="lg:col-span-5 flex flex-col justify-between">
                 <div>
                   <Link to="/" className="inline-flex items-center gap-3 group">
-                    <div className="p-0.5 rounded-xl ">
+                    <div className="p-0.5 rounded-xl bg-gradient-to-tr from-[#00ffa8] to-cyan-400">
                       <img
-                        src={`${process.env.PUBLIC_URL}/icons/applogo.png`}
-                        className="h-9 w-9 rounded-[10px] object-cover bg-[#070a09]"
+                        src={`${process.env.PUBLIC_URL}/images/logo.jpg`}
+                        className="h-8 w-8 lg:h-9 lg:w-9 rounded-[10px] object-cover bg-[#070a09]"
                         alt="SecureShareX"
                       />
                     </div>
                     <div>
-                      <span className="text-lg font-bold tracking-tight text-white group-hover:text-[#00ffa8] transition-colors">
+                      <span className="text-base lg:text-lg font-bold tracking-tight text-white group-hover:text-[#00ffa8] transition-colors">
                         SecureShareX
                       </span>
-                      <p className="text-[11px] font-mono uppercase tracking-widest text-[#00ffa8]/80">
+                      <p className="text-[10px] lg:text-[11px] font-mono uppercase tracking-widest text-[#00ffa8]/80">
                         Decentralized Storage
                       </p>
                     </div>
                   </Link>
 
-                  <p className="mt-5 text-sm text-zinc-400 leading-relaxed max-w-sm">
+                  <p className="mt-3 lg:mt-5 text-xs sm:text-sm text-zinc-400 leading-relaxed max-w-sm">
                     Store files permanently on IPFS via Pinata and manage
                     wallet-based access permissions on the Polygon blockchain.
                   </p>
                 </div>
 
-                <div className="mt-6 flex items-center gap-2.5">
+                <div className="mt-5 lg:mt-6 flex flex-wrap items-center gap-2">
                   <a
                     href="https://github.com/Raja543/File-storage-system"
                     target="_blank"
                     rel="noreferrer"
                     aria-label="GitHub"
-                    className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
                   >
                     <svg
-                      className="w-4 h-4 fill-current"
+                      className="w-3.5 h-3.5 fill-current"
                       viewBox="0 0 24 24"
                       aria-hidden="true"
                     >
@@ -64,7 +64,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noreferrer"
                     aria-label="X / Twitter"
-                    className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
                   >
                     <svg
                       className="w-3.5 h-3.5 fill-current"
@@ -78,7 +78,7 @@ const Footer = () => {
                   <a
                     href="mailto:rajakumarmahto952@gmail.com"
                     aria-label="Email"
-                    className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 lg:py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-zinc-300 hover:text-[#00ffa8] hover:border-[#00ffa8]/40 transition"
                   >
                     <Mail className="w-3.5 h-3.5" />
                     Contact
@@ -86,12 +86,12 @@ const Footer = () => {
                 </div>
               </div>
 
-              <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8 text-sm">
+              <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6 lg:gap-8 text-xs sm:text-sm">
                 <div>
-                  <h3 className="text-xs font-semibold text-white uppercase tracking-wider mb-4">
+                  <h3 className="text-[11px] lg:text-xs font-semibold text-white uppercase tracking-wider mb-3 lg:mb-4">
                     Platform
                   </h3>
-                  <ul className="space-y-3 text-zinc-400">
+                  <ul className="space-y-2.5 lg:space-y-3 text-zinc-400">
                     <li>
                       <Link
                         to="/upload"
@@ -128,10 +128,10 @@ const Footer = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-xs font-semibold text-white uppercase tracking-wider mb-4">
+                  <h3 className="text-[11px] lg:text-xs font-semibold text-white uppercase tracking-wider mb-3 lg:mb-4">
                     Infrastructure
                   </h3>
-                  <ul className="space-y-3 text-zinc-400">
+                  <ul className="space-y-2.5 lg:space-y-3 text-zinc-400">
                     <li>
                       <a
                         href="https://www.pinata.cloud/"
@@ -159,11 +159,11 @@ const Footer = () => {
                   </ul>
                 </div>
 
-                <div>
-                  <h3 className="text-xs font-semibold text-white uppercase tracking-wider mb-4">
+                <div className="col-span-2 sm:col-span-1">
+                  <h3 className="text-[11px] lg:text-xs font-semibold text-white uppercase tracking-wider mb-3 lg:mb-4">
                     Project
                   </h3>
-                  <ul className="space-y-3 text-zinc-400">
+                  <ul className="flex sm:block items-center gap-4 sm:space-y-2.5 lg:space-y-3 text-zinc-400">
                     <li>
                       <a
                         href="https://github.com/Raja543/File-storage-system"
@@ -181,17 +181,17 @@ const Footer = () => {
               </div>
             </div>
 
-            <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+            <div className="mt-8 lg:mt-12 pt-5 lg:pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
               <span>
                 &copy; {new Date().getFullYear()} SecureShareX. All rights
                 reserved.
               </span>
               <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#00ffa8]/10 border border-[#00ffa8]/25 text-[#00ffa8] font-medium">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#00ffa8]/10 border border-[#00ffa8]/25 text-[#00ffa8] font-medium">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#00ffa8]" />
                   Polygon Ready
                 </span>
-                <span className="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-zinc-300 font-medium">
+                <span className="px-2.5 py-1 rounded-full bg-white/[0.04] border border-white/10 text-zinc-300 font-medium">
                   Pinata IPFS
                 </span>
               </div>
