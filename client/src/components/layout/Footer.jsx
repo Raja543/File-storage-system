@@ -21,7 +21,7 @@ const Footer = () => {
                   <Link to="/" className="inline-flex items-center gap-3 group">
                     <div className="p-0.5 rounded-xl bg-gradient-to-tr from-[#00ffa8] to-cyan-400">
                       <img
-                        src={`${process.env.PUBLIC_URL}/images/logo.jpg`}
+                        src={`${process.env.PUBLIC_URL}/icons/applogo.png`}
                         className="h-8 w-8 lg:h-9 lg:w-9 rounded-[10px] object-cover bg-[#070a09]"
                         alt="SecureShareX"
                       />

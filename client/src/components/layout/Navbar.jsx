@@ -16,7 +16,7 @@ const navLinks = [
   { to: "/upload", text: "Upload", icon: UploadCloud },
   { to: "/myfiles", text: "My Files", icon: FolderOpen },
   { to: "/allowlist", text: "Allow List", icon: ShieldCheck },
-  { to: "/working", text: "How It Works", shortText: "Guide", icon: HelpCircle },
+  { to: "/working", text: "Guide", shortText: "Guide", icon: HelpCircle },
 ];
 
 const Navbar = () => {
@@ -48,7 +48,7 @@ const Navbar = () => {
             <NavLink to="/" className="flex items-center gap-2.5">
               <img
                 className="w-8 h-8 rounded-lg object-cover border border-white/15"
-                src={`${process.env.PUBLIC_URL}/icons/app-logo.png`}
+                src={`${process.env.PUBLIC_URL}/icons/applogo.png`}
                 alt="SecureShareX"
               />
               <span className="text-base font-semibold tracking-tight text-white">
