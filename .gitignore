@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build & Hardhat outputs
+client/build/
+blockchain/cache/
+blockchain/artifacts/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# OS & IDE
+.DS_Store
+.idea/
