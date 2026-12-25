@@ -107,8 +107,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 - Raja Kumar([@Raja543](https://github.com/Raja543))
 
-- Dip Karmakar ([@Dipk47](https://github.com/Dipk47))
-
 ## Contact
 
 For any questions or inquiries, please contact rajakumarmahto952@gmail.com , dipkarmakar14@gmail.com
