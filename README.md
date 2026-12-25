@@ -109,13 +109,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Contact
 
-For any questions or inquiries, please contact rajakumarmahto952@gmail.com , dipkarmakar14@gmail.com
-
-## Socials
- Follow on social to get insights of upcoming web3 projects
-1. Raja
-   ([Linkedin](https://www.linkedin.com/in/raja-kumar-857a44247/))
-   ([Twitter](https://twitter.com/rajakumar952?t=B_EHwGYBibDqaUuuflkrcg&s=09))
-2. Dip Karmakar
-   ([Linkedin](https://www.linkedin.com/in/dip-karmakar-a19179215/))
-   ([Twitter](https://twitter.com/0xdipkarmakar?t=kt_0APX0iQX3z9N72Gu_mQ&s=09))
+For any questions or inquiries, please contact rajakumarmahto952@gmail.com
